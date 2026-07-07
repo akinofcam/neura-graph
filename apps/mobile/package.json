@@ -1,0 +1,22 @@
+{
+  "name": "@neura-graph/mobile",
+  "version": "0.2.0",
+  "description": "NeuraGraph Mobile Application (React Native)",
+  "scripts": {
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "web": "react-native-web-dev-server",
+    "build:android": "cd android && ./gradlew assembleRelease",
+    "build:ios": "cd ios && xcodebuild -workspace NeuraGraph.xcworkspace -scheme NeuraGraph -configuration Release"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-native": "^0.72.0",
+    "zustand": "^4.3.8",
+    "@react-navigation/native": "^6.1.0",
+    "@react-navigation/stack": "^6.3.0",
+    "@neura-graph/shared": "*",
+    "@neura-graph/sync": "*",
+    "@neura-graph/encryption": "*"
+  }
+}

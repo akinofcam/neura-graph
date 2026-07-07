@@ -1,0 +1,35 @@
+# Node
+node_modules/
+npm-debug.log
+yarn.error.log
+dist/
+build/
+
+# .NET
+bin/
+obj/
+*.csproj.user
+*.sln.DotSettings.user
+packages/
+.vs/
+.vscode/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Temp
+tmp/
+temp/
